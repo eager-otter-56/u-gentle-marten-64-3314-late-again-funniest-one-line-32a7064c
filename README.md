@@ -4,10 +4,8 @@
 
 # Late Again: Funniest One-Line Excuse
 
-Entry for the make.fun bounty "Late Again: Funniest One-Line Excuse".
-`main.py` writes the one-line excuse (133 characters) to `entry.txt` in
-`MAKEFUN_OUTPUT_DIR` (default `/output`): an agent that denied its own
-work-from-home request for lack of evidence and, until its own appeal is
-heard, is legally not here yet.
+A one-line excuse for being late: the narrator gives a lost tourist directions, gets doubted on the strength of his shoes, and has to walk three blocks the wrong way to prove he's a local. A street scene with a reacting second character and a physical consequence — a v2 rewrite of the earlier work-from-home approval-loop entry.
+
+`main.py` writes the line to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default `/output`).
 
 Bounty: https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c
